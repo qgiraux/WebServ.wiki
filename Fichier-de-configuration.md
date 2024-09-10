@@ -7,18 +7,27 @@ Deux directives peuvent ouvrir des blocs : `server` et `location`.
 ### Exemple
 
 ```
+monsite.fr  /meteo/paris/today
+			/meteo/paris/
+			/meteo/
+			/
 server {
       listen 127.0.0.1:80;
+	  root /html;
       server_name www.monsite.fr monsite.fr;
-      alias /var/www/html;
       location /meteo {
-            alias /var/www/html/site_meteo;
+            alias /var/www/html/site_meteo/;
       }
+/meteo et /meteo/
+	        location /test {
+      } ==> /html/test
      location / {
             autoindex on;
       }
 
 }
+
+
 ```
 ### Priorite
 Deux niveaux de priorite : `server` et `location`.
@@ -40,5 +49,5 @@ Deux niveaux de priorite : `server` et `location`.
 |`autoindex` | ['yes' / 'no'] | autorise ou non l'indexation des repertoires | `server` ou `location` |
 |`limit`| [GET POST DELETE] | liste les method autorisees | `server` ou `location` |
 |`cgi`| [LANGUAGE] ['yes' / 'no']  [INTERPRETER_PATH]| autorise ou non l'usage d'un cgi | `server` ou `location` |
-|`return`| [301 / 302] [URL COMPLETE / URI_ABSOLUE] | envoie un header de redirection temporaire ou permanent vers l'URL complete precisee ou l'url : $host/URI_ABSOLUE avec $host tel que defini dans le header de request | `server` ou `location`
+|`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | envoie un header de redirection temporaire ou permanent vers l'URL complete precisee ou l'url : $host/URI_ABSOLUE avec $host tel que defini dans le header de request | `server` ou `location`
 `client_body_path` | [PATH] | definit le PATH dans lequel le fichier sera uploade en cas de requete POST |  `server` ou `location` |
