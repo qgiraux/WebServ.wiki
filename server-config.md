@@ -1,6 +1,7 @@
 # Class ServerConfig
 
-Cette classe definit l'objet server-config contenant
+Cette classe definit l'objet server-config contenant toutes les informations d'un bloc server.
+
 
 
 ```
@@ -16,7 +17,8 @@ class ServerConfig
 		std::string get_error_page(std::string request_uri, int error_code);
 		bool get_autoindex_status(std::string request_uri);
 		bool get_method_status(std::string request_uri, std::string method); // est-ce-que la methode est autorisee?
-		bool get_cgi_status(std::string request_uri, std::string cgi); // est-ce-que le cgi est autorisee?
+		bool get_cgi_path(std::string request_uri, std::string cgi);
+
 		int get_return(std::string request_uri, std::string &new_host); // renvoie -1 pas de redirection | redirection : 301 ou 302
 																	  // et set la reference new_host
 		std::string get_directive( std::string request_uri, std::string directive);
@@ -27,3 +29,34 @@ class ServerConfig
 }
 
 ```
+## Methodes
+
+| **Prototype**    |      **Usage**  |
+| --------- | -----          |
+|`std::string  get_directive( std::string request_uri, std::string directive)`| Retourne la directive demandee : full_ressource (completee avec l'alias) / max_body_size
+|	`bool get_method_status(std::string request_uri, std::string method); `| est-ce-que la methode est autorisee?|
+|`bool get_autoindex_status(std::string request_uri);`| retourne si l'autoindex est autorise pour cette uri/repertoire|
+|`bool get_cgi_path(std::string request_uri, std::string cgi); `|retourne le path complet vers l'interpreteur CGI. Retourne une chaine vide si le cgi n'est pas autorise ou n'existe pas|
+|`int get_return(std::string request_uri, std::string &new_host);`| renvoie -1 pas de redirection  redirection : 301 ou 302  et set la reference new_host|
+|`std::string get_error_page(std::string request_uri, int error_code);`| retourne le path vers la page d'erreur|
+
+## Ordre de priorite
+
+### Recherche des location
+A partir de l'URI on commence par chercher la location exact en reduisant le path recursivement ( /path/to/uri --> /path/to --> /path --> /).
+La location / est une location fallback qui est presente par defaut dans tous les
+blocs server.
+
+### Recherche de directive
+Quand une methode publique depend d'une directive elle va d'abord chercher si une location matche, si aucune location ne matche
+
+## Valeur par defaut
+Ces valeurs dont determinee par defaut dans la map top settings lors de la construction de l'objet. Elles peuvent etre overridees lors du parsing des directives top level du server.
+
+* `autoindex off`
+* `alias /var/www/html/`
+* `index index.html`
+* `limit GET POST DELETE`
+* `client_body_path /var/www/default_upload_path`
+* `client_max_body_size 500000`
+* `location / {}` ==> Est ajoutee comme location par defaut dans la map locations
