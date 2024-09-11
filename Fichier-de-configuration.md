@@ -39,6 +39,7 @@ Deux niveaux de priorite : `server` et `location`.
 
 Examples de la doc nginx:
 
+### Priorite
 | Directive | NGINX | webserv | Commentaire |
 | ------------- | -------------| -------------|-------------  | -------------  |
 | listen 127.0.0.1:8000; | OUI | OUI ||
