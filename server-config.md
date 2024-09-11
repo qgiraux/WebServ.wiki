@@ -43,7 +43,7 @@ class ServerConfig
 ### Directives
 | DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
-|`server`       | /  [{}] | |  main|
+|`server`       | /  [{}] | ServerConfig|  main|
 |`listen`| [ADDR:PORT] ou [PORT]| getAddress(); getPort() | server
 |`location`| [URI] [{}] | / | server
 |`alias` | [PATH]| Pour la recherche de path, va remplacer URI de la requete par le chemin de l'alias | `server` ou `location`
