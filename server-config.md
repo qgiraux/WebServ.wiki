@@ -2,6 +2,23 @@
 
 Cette classe definit l'objet server-config contenant toutes les informations d'un bloc server.
 
+# ServerConfig
+```
+class BlockSimpleConfig
+{
+	public:
+
+		bool		knownDirective(std::string directive_name);
+		bool		inDirectives(std::string directive_name);
+		std::string	getDirectiveParameter(std::string directive_name);
+		bool		inDirectiveParameters(std::string directive_name, std::string parameter);
+};
+
+class ServerConfig : public BlockSimpleConfig
+	 	bool		inDirectives(std::string request_uri, std::string directive_name);
+		std::string	getDirectiveParameter(std::string request_uri, std::string directive_name);
+		bool		inDirectiveParameters(std::string request_uri, std::string directive_name, std::string parameter);
+```
 
 # ServerConfig [DEPRECIATED]
 ```
