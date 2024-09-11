@@ -53,10 +53,10 @@ class ServerConfig
 |`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| `getServerNames()` | `server`
 |`index`| [FILENAME,...] | specifie une liste de noms de fichiers (au moins un) que le serveur doit tester dans le cas d'une requete vers un repertoire | `server` ou `location`
-|`error_page`| [ERROR_CODE ...] [PATH ABSOLU/custom_error.html] | `getDirectiveParameters(-, "error_page")` | `server` ou `location`
-|`client_max_body_size`|[BODY_SIZE]|Limite la taille du body des clients (en octet).| `server` ou `location`
-|`autoindex` | ['yes' / 'no'] | autorise ou non l'indexation des repertoires | `server` ou `location` |
-|`limit`| [GET POST DELETE] | liste les method autorisees | `server` ou `location` |
+|`error_page`| [ERROR_CODE,...] [PATH ABSOLU/custom_error.html] | `getDirectiveParameters(-, "error_page")` | `server` ou `location`
+|`client_max_body_size`|[BODY_SIZE]|`getDirectiveParameter(-, "client_max_body_size")`| `server` ou `location`
+|`autoindex` | ['yes' / 'no'] | `getDirectiveParameter(-, "autoindex")`| `server` ou `location` |
+|`limit`| [GET POST DELETE] | `inDirectiveParameters(-, "limit", "GET");` | `server` ou `location` |
 |`cgi`| [LANGUAGE] ['yes' / 'no']  [INTERPRETER_PATH]| autorise ou non l'usage d'un cgi | `server` ou `location` |
 |`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | envoie un header de redirection temporaire ou permanent vers l'URL complete precisee ou l'url : $host/URI_ABSOLUE avec $host tel que defini dans le header de request | `server` ou `location`
 `client_body_path` | [PATH] | definit le PATH dans lequel le fichier sera uploade en cas de requete POST |  `server` ou `location` |
