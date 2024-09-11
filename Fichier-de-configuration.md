@@ -48,7 +48,6 @@ Deux niveaux de priorite : `server` et `location`.
 | listen *:8000; | OUI | ??? |`If the directive is not present then either *:80 is used if nginx runs with the superuser privileges, or *:8000 otherwise.`|
 | listen localhost:8000; | OUI | ??? ||
 | listen [::]:8000; | OUI | NON | IPv6 |
-| listen unix:/var/run/nginx.sock; | OUI | NON | IPv6 |
 
 
 
