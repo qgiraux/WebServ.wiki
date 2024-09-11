@@ -7,14 +7,20 @@ Cette classe definit l'objet server-config contenant toutes les informations d'u
 
 //Classe de Configuration Server
 //Preciser request_uri pour obtenir la configuration appropriee pour l'uri
+
 class ServerConfig : public BlockSimpleConfig
 {
  	public:
  	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
+ 	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
 	 	bool		inDirectives(std::string request_uri, std::string directive_name);
- 	 	//Renvoie le premier argument de le Directive
+
+ 	 	//Renvoie le premier argument de la Directive
+ 	 	//Exemple: "autoindex yes;" -> inDirectives([uri], "autoindex") == "yes"
 		std::string	getDirectiveParameter(std::string request_uri, std::string directive_name);
+
  	 	//Verifie si l'agrument est present
+ 	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
 		bool		inDirectiveParameters(std::string request_uri, std::string directive_name, std::string parameter);
 };
 ```
