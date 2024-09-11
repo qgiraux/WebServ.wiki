@@ -37,7 +37,7 @@ Deux niveaux de priorite : `server` et `location`.
 
 ### Listen
 
-Examples de la doc nginx:
+Comparaison avec la doc nginx:
 
 | Directive | NGINX | webserv | Commentaire |
 | ------------- | -------------| -------------|-------------  |
