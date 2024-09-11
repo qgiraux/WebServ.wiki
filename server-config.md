@@ -1,6 +1,6 @@
 # Class ServerConfig
 
-Cette classe definit l'objet server-config contenant toutes la configuration d'un bloc server.
+Cette classe definit l'objet server-config contenant la configuration d'un bloc server.
 
 # ServerConfig (WIP)
 ```
