@@ -30,8 +30,8 @@ class ServerConfig
 };
 ```
 
-### Mots-cles
-| COMMANDES      |  ARGUMENTS                   | FONCTION                                                               |  BLOC  |
+### Directives
+| DIRECTIVE      |  ARGUMENTS                   | FONCTION                                                               |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
 |`server`       | aucun [{}]    | Ouvre un bloc server. Un bloc server doit contenir au moins un `listen`|  aucun (top level uniquement)|
 |`listen`| [ADDR:PORT] ou [PORT]| Configure le couple addresse:port sur lequel le serveur va ecouter. Il doit y avoir au moins un `listen` par bloc `server`. Si l'addresse n'est pas fournie, le serveur ecoute sur toutes les addresses disponibles | `server` uniquement
