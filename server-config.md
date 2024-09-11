@@ -11,9 +11,8 @@ Cette classe definit l'objet server-config contenant la configuration d'un bloc 
 class ServerConfig
 {
  	public:
- 	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
- 	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
-	 	bool		inDirectives(std::string request_uri, std::string directive_name);
+
+ 	 	// A UTILISER
 
  	 	//Renvoie le premier argument de la Directive
  	 	//Exemple: "autoindex yes;" -> inDirectives([uri], "autoindex") == "yes"
@@ -23,14 +22,21 @@ class ServerConfig
  	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
 		bool		inDirectiveParameters(std::string request_uri, std::string directive_name, std::string parameter);
 
- 	 	//Complete les valeurs par defaut
- 	 	//Revoie un code d'erreur en cas d'erreur
-		int	ServerConfig::fillAll(void);
-
 		//Getter (address, port, server_name list)
 		const std::string		&getAddress(void) const;
 		const std::string		&getPort(void) const;
 		const std::list<std::string>	&getServerNames(void) const;
+
+ 	 	// EN VUE DE MODIFICATIONS DANS LE CODE
+
+ 	 	//Complete les valeurs par defaut
+ 	 	//Renvoie un code d'erreur en cas d'erreur
+		int	ServerConfig::fillAll(void);
+
+ 	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
+ 	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
+	 	bool		inDirectives(std::string request_uri, std::string directive_name);
+
 };
 ```
 
