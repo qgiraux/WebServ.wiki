@@ -37,12 +37,13 @@ Deux niveaux de priorite : `server` et `location`.
 
 ### Listen
 
-Comparaison avec la doc nginx:
+`listen address[:port]`
+`If only address is given, the port 80 is used.` 
 
 | Directive | NGINX | webserv | Commentaire |
 | ------------- | -------------| -------------|-------------  |
 | listen 127.0.0.1:8000; | OUI | OUI |A Faire|
-| listen 127.0.0.1; | OUI | OUI |`If only address is given, the port 80 is used.` |
+| listen 127.0.0.1; | OUI | OUI |`listen 127.0.0.1:80;` |
 | listen 8000; | OUI | ??? ||
 | listen *:8000; | OUI | ??? |`If the directive is not present then either *:80 is used if nginx runs with the superuser privileges, or *:8000 otherwise.`|
 | listen localhost:8000; | OUI | ??? ||
