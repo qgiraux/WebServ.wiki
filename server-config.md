@@ -49,13 +49,13 @@ class ServerConfig
 | ------------- | -------------                | -------------                                                          |  -------------  |
 |`server`       | /  [{}] | ServerConfig|  `main`|
 |`listen`| [ADDR:PORT] ou [PORT]| `getAddress()`; `getPort()` | `server`
-|`location`| [URI] [{}] | / | server
+|`location`| [URI] [{}] | / | `server`
 |`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| `getServerNames()` | `server`
 |`index`| [FILENAME,...] | specifie une liste de noms de fichiers (au moins un) que le serveur doit tester dans le cas d'une requete vers un repertoire | `server` ou `location`
 |`error_page`| [ERROR_CODE,...] [PATH ABSOLU/custom_error.html] | `getDirectiveParameters(-, "error_page")` | `server` ou `location`
 |`client_max_body_size`|[BODY_SIZE]|`getDirectiveParameter(-, "client_max_body_size")`| `server` ou `location`
-|`autoindex` | ['yes' / 'no'] | `getDirectiveParameter(-, "autoindex")`| `server` ou `location` |
+|`autoindex` | ['on' / 'off'] | `getDirectiveParameter(-, "autoindex")` `inDirectiveParameters(-, "autoindex", 'off')`| `server` ou `location` |
 |`limit`| [GET POST DELETE] | `inDirectiveParameters(-, "limit", "GET");` | `server` ou `location` |
 |`cgi`| [LANGUAGE] ['yes' / 'no']  [INTERPRETER_PATH] ???| ??? | `server` ou `location` |
 |`return`| [30x] [URL COMPLETE / URI_ABSOLUE] ??? | ??? | `server` ou `location`
