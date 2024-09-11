@@ -31,7 +31,7 @@ class ServerConfig
 
  	 	//Complete les valeurs par defaut
  	 	//Renvoie un code d'erreur en cas d'erreur
-		int	ServerConfig::fillAll(void);
+		int		fillAll(void);
 
  	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
  	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
