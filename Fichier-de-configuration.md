@@ -41,7 +41,7 @@ Examples de la doc nginx:
 
 ### Priorite
 | Directive | NGINX | webserv | Commentaire |
-| ------------- | -------------| -------------|-------------  | -------------  |
+| ------------- | -------------| -------------|-------------  |
 | listen 127.0.0.1:8000; | OUI | OUI ||
 | listen 8000; | NGINX | webserv ||
 | listen *:8000; | NGINX | webserv ||
