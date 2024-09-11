@@ -53,7 +53,7 @@ class ServerConfig
 |`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| `getServerNames()` | `server`
 |`index`| [FILENAME,...] | specifie une liste de noms de fichiers (au moins un) que le serveur doit tester dans le cas d'une requete vers un repertoire | `server` ou `location`
-|`error_page`| [ERROR_CODE] [PATH ABSOLU/custom_error.html] | `getDirectiveParameters(-, "error_page")` | `server` ou `location`
+|`error_page`| [ERROR_CODE ...] [PATH ABSOLU/custom_error.html] | `getDirectiveParameters(-, "error_page")` | `server` ou `location`
 |`client_max_body_size`|[BODY_SIZE]|Limite la taille du body des clients (en octet).| `server` ou `location`
 |`autoindex` | ['yes' / 'no'] | autorise ou non l'indexation des repertoires | `server` ou `location` |
 |`limit`| [GET POST DELETE] | liste les method autorisees | `server` ou `location` |
