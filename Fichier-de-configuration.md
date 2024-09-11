@@ -35,6 +35,21 @@ Deux niveaux de priorite : `server` et `location`.
 `location` : le setting ne va s'appliquer que si la location 'matche' et va **surcharger** le setting server preexistant.
 
 
+###Listen
+
+Examples de la doc nginx:
+
+| Directive | NGINX | webserv | Commentaire |
+| ------------- | -------------| -------------|-------------  | -------------  |
+| listen 127.0.0.1:8000; | OUI | OUI ||
+| listen 8000; | NGINX | webserv ||
+| listen *:8000; | NGINX | webserv ||
+| listen localhost:8000; | NGINX | webserv ||
+| listen [::]:8000; | NGINX | webserv | IPv6 |
+| listen unix:/var/run/nginx.sock; | OUI | NON | IPv6 |
+
+`If only address is given, the port 80 is used.` 
+
 ### Mots-cles
 | COMMANDES      |  ARGUMENTS                   | FONCTION                                                               |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
