@@ -49,7 +49,7 @@ Deux niveaux de priorite : `server` et `location`.
 | listen localhost:8000; | OUI | ??? ||
 | listen [::]:8000; | OUI | NON | IPv6 |
 | listen [::]:8000; | OUI | NON | IPv6 | 
-| listen unix:/var/run/nginx.sock; | OUI | NON |'set the path for a UNIX-domain socket on which the server will accept requests.'|
+| listen unix:/var/run/nginx.sock; | OUI | NON |`sets the path for a UNIX-domain socket on which the server will accept requests.`|
 
 ### Mots-cles
 | COMMANDES      |  ARGUMENTS                   | FONCTION                                                               |  BLOC  |
