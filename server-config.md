@@ -41,11 +41,11 @@ class ServerConfig
 ```
 
 ### Directives
-| DIRECTIVE      |  ARGUMENTS .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
+| DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
-|`server`       | /    | |  main|
+|`server`       | /  [{}] | |  main|
 |`listen`| [ADDR:PORT] ou [PORT]| getAddress(); getPort() | server
-|`location`| [URI] [{}] | Definit un ensemble de regles valables pour une URI specifique. Toutes les instructions a l'interieur d'un bloc location surchargent les instructions precedentes dans le bloc server | `server` uniquement
+|`location`| [URI] [{}] | / | server
 |`alias` | [PATH]| Pour la recherche de path, va remplacer URI de la requete par le chemin de l'alias | `server` ou `location`
 `server_name` | [DOMAIN,...]| Liste de noms de domaines (au moins un) servant a choisir entre plusieurs serveurs virtuels ecoutant sur une meme interface addresse:port | `server` uniquement
 |`index`| [FILENAME,...] | specifie une liste de noms de fichiers (au moins un) que le serveur doit tester dans le cas d'une requete vers un repertoire | `server` ou `location`
