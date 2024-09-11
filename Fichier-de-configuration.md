@@ -35,11 +35,10 @@ Deux niveaux de priorite : `server` et `location`.
 `location` : le setting ne va s'appliquer que si la location 'matche' et va **surcharger** le setting server preexistant.
 
 
-###Listen
+### Listen
 
 Examples de la doc nginx:
 
-### Priorite
 | Directive | NGINX | webserv | Commentaire |
 | ------------- | -------------| -------------|-------------  |
 | listen 127.0.0.1:8000; | OUI | OUI |A Faire|
