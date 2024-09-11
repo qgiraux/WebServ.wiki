@@ -73,6 +73,7 @@ class ServerConfig
 A partir de l'URI on commence par chercher la location exact en reduisant le path recursivement ( /path/to/uri --> /path/to --> /path --> /).
 La location / est une location fallback qui est presente par defaut dans tous les
 blocs server.
+(jerperez: il faut cpmpleter pour la directive alias)
 
 ### Recherche de directive
 Quand une methode publique depend d'une directive elle va d'abord chercher si une location matche, si aucune location ne matche
