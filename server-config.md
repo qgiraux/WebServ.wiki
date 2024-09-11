@@ -8,7 +8,7 @@ Cette classe definit l'objet server-config contenant toutes les informations d'u
 //Classe de Configuration Server
 //Preciser request_uri pour obtenir la configuration appropriee pour l'uri
 
-class ServerConfig : public BlockSimpleConfig
+class ServerConfig
 {
  	public:
  	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
