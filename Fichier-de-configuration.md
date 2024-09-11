@@ -46,7 +46,7 @@ Deux niveaux de priorite : `server` et `location`.
 |`index`| [FILENAME,...] | specifie une liste de noms de fichiers (au moins un) que le serveur doit tester dans le cas d'une requete vers un repertoire | `server` ou `location`
 |`error_page`| [ERROR_CODE] [PATH ABSOLU/custom_error.html] | specifie une page html customisee correspondant au code d'erreur specifie. | `server` ou `location`
 |`client_max_body_size`|[BODY_SIZE]|Limite la taille du body des clients (en octet).| `server` ou `location`
-|`autoindex` | ['yes' / 'no'] | autorise ou non l'indexation des repertoires | `server` ou `location` |
+|`autoindex` | ['on' / 'off'] | autorise ou non l'indexation des repertoires | `server` ou `location` |
 |`limit`| [GET POST DELETE] | liste les method autorisees | `server` ou `location` |
 |`cgi`| [LANGUAGE] ['yes' / 'no']  [INTERPRETER_PATH]| autorise ou non l'usage d'un cgi | `server` ou `location` |
 |`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | envoie un header de redirection temporaire ou permanent vers l'URL complete precisee ou l'url : $host/URI_ABSOLUE avec $host tel que defini dans le header de request | `server` ou `location`
