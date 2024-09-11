@@ -3,7 +3,7 @@
 Cette classe definit l'objet server-config contenant toutes les informations d'un bloc server.
 
 
-
+# ServerConfig [DEPRECIATED]
 ```
 class ServerConfig
 {
