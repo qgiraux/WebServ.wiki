@@ -57,9 +57,9 @@ class ServerConfig
 |`client_max_body_size`|[BODY_SIZE]|`getDirectiveParameter(-, "client_max_body_size")`| `server` ou `location`
 |`autoindex` | ['yes' / 'no'] | `getDirectiveParameter(-, "autoindex")`| `server` ou `location` |
 |`limit`| [GET POST DELETE] | `inDirectiveParameters(-, "limit", "GET");` | `server` ou `location` |
-|`cgi`| [LANGUAGE] ['yes' / 'no']  [INTERPRETER_PATH]| autorise ou non l'usage d'un cgi | `server` ou `location` |
-|`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | envoie un header de redirection temporaire ou permanent vers l'URL complete precisee ou l'url : $host/URI_ABSOLUE avec $host tel que defini dans le header de request | `server` ou `location`
-`client_body_path` | [PATH] | definit le PATH dans lequel le fichier sera uploade en cas de requete POST |  `server` ou `location` |
+|`cgi`| [LANGUAGE] ['yes' / 'no']  [INTERPRETER_PATH] ???| ??? | `server` ou `location` |
+|`return`| [30x] [URL COMPLETE / URI_ABSOLUE] ??? | ??? | `server` ou `location`
+`client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
 
 
 # ServerConfig [DEPRECIATED]
