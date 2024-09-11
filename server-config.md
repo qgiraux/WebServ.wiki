@@ -31,7 +31,7 @@ class ServerConfig
 ```
 
 ### Directives
-| DIRECTIVE      |  ARGUMENTS                   | FONCTION                                                               |  BLOC  |
+| DIRECTIVE      |  ARGUMENTS .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
 |`server`       | /    | |  main|
 |`listen`| [ADDR:PORT] ou [PORT]| Configure le couple addresse:port sur lequel le serveur va ecouter. Il doit y avoir au moins un `listen` par bloc `server`. Si l'addresse n'est pas fournie, le serveur ecoute sur toutes les addresses disponibles | `server` uniquement
