@@ -15,8 +15,12 @@ class ServerConfig
  	 	// A UTILISER
 
  	 	//Renvoie le premier argument de la Directive
- 	 	//Exemple: "autoindex yes;" -> inDirectives([uri], "autoindex") == "yes"
+ 	 	//Exemple: "autoindex yes;" -> getDirectiveParameter([uri], "autoindex") == "yes"
 		std::string	getDirectiveParameter(std::string request_uri, std::string directive_name);
+
+ 	 	//Renvoie les arguments de la Directive
+		//Exemple: "error_page 404 /youdieded.html;" -> getDirectiveParameters([uri], "error_page") == {"404", "/youdieded.html"}
+ 	 	std::list<std::string>	getDirectiveParameters(std::string request_uri, std::string directive_name);
 
  	 	//Verifie si l'agrument est present
  	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
