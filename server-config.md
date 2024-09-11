@@ -43,10 +43,10 @@ class ServerConfig
 ### Directives
 | DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
-|`server`       | /  [{}] | ServerConfig|  main|
-|`listen`| [ADDR:PORT] ou [PORT]| getAddress(); getPort() | server
+|`server`       | /  [{}] | ServerConfig|  `main`|
+|`listen`| [ADDR:PORT] ou [PORT]| `getAddress()`; `getPort()` | `server`
 |`location`| [URI] [{}] | / | server
-|`alias` | [PATH]| Pour la recherche de path, va remplacer URI de la requete par le chemin de l'alias | `server` ou `location`
+|`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| Liste de noms de domaines (au moins un) servant a choisir entre plusieurs serveurs virtuels ecoutant sur une meme interface addresse:port | `server` uniquement
 |`index`| [FILENAME,...] | specifie une liste de noms de fichiers (au moins un) que le serveur doit tester dans le cas d'une requete vers un repertoire | `server` ou `location`
 |`error_page`| [ERROR_CODE] [PATH ABSOLU/custom_error.html] | specifie une page html customisee correspondant au code d'erreur specifie. | `server` ou `location`
