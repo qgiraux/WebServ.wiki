@@ -42,7 +42,7 @@ Deux niveaux de priorite : `server` et `location`.
 
 | Directive | NGINX | webserv | Commentaire |
 | ------------- | -------------| -------------|-------------  |
-| listen 127.0.0.1:8000; | OUI | OUI |A Faire|
+| listen 127.0.0.1:8000; | OUI | OUI ||
 | listen 127.0.0.1; | OUI | OUI |`listen 127.0.0.1:80;` |
 | listen 8000; | OUI | ??? ||
 | listen *:8000; | OUI | ??? |`If the directive is not present then either *:80 is used if nginx runs with the superuser privileges, or *:8000 otherwise.`|
