@@ -33,7 +33,7 @@ class ServerConfig
 ### Directives
 | DIRECTIVE      |  ARGUMENTS                   | FONCTION                                                               |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
-|`server`       | aucun [{}]    | Ouvre un bloc server. Un bloc server doit contenir au moins un `listen`|  aucun (top level uniquement)|
+|`server`       | /    | Ouvre un bloc server. Un bloc server doit contenir au moins un `listen`|  aucun (top level uniquement)|
 |`listen`| [ADDR:PORT] ou [PORT]| Configure le couple addresse:port sur lequel le serveur va ecouter. Il doit y avoir au moins un `listen` par bloc `server`. Si l'addresse n'est pas fournie, le serveur ecoute sur toutes les addresses disponibles | `server` uniquement
 |`location`| [URI] [{}] | Definit un ensemble de regles valables pour une URI specifique. Toutes les instructions a l'interieur d'un bloc location surchargent les instructions precedentes dans le bloc server | `server` uniquement
 |`alias` | [PATH]| Pour la recherche de path, va remplacer URI de la requete par le chemin de l'alias | `server` ou `location`
