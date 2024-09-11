@@ -86,7 +86,7 @@ Ces valeurs dont determinee par defaut dans la map top settings lors de la const
 * `limit GET POST DELETE`
 * `client_body_path /var/www/default_upload_path`
 * `client_max_body_size 500000`
-* `location / {}` ==> Est ajoutee comme location par defaut dans la map locations
+* `location / {}` ==> Est ajoutee comme location par defaut dans la map locations (jerperez: non, pas besoin j'utilise les valeurs par defaut)
 
 
 ## Ressource
