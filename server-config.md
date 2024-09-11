@@ -23,7 +23,7 @@ class ServerConfig : public BlockSimpleConfig
  	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
 		bool		inDirectiveParameters(std::string request_uri, std::string directive_name, std::string parameter);
 
-		//Getter (address, port, server_name)
+		//Getter (address, port, server_name list)
 		const std::string		&getAddress(void) const;
 		const std::string		&getPort(void) const;
 		const std::list<std::string>	&getServerNames(void) const;
