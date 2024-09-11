@@ -23,6 +23,10 @@ class ServerConfig
  	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
 		bool		inDirectiveParameters(std::string request_uri, std::string directive_name, std::string parameter);
 
+ 	 	//Complete les valeurs par defaut
+ 	 	//Revoie un code d'erreur en cas d'erreur
+		int	ServerConfig::fillAll(void);
+
 		//Getter (address, port, server_name list)
 		const std::string		&getAddress(void) const;
 		const std::string		&getPort(void) const;
