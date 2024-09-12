@@ -31,6 +31,10 @@ class ServerConfig
 		const std::string		&getPort(void) const;
 		const std::list<std::string>	&getServerNames(void) const;
 
+		// WIP
+		// Compare les infos requete avec le serveur
+		bool		serverCmp(std::string address; std::string port; std::string server_name);
+
  	 	// EN VUE DE MODIFICATIONS DANS LE CODE
 
  	 	//Complete les valeurs par defaut
