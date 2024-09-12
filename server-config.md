@@ -13,6 +13,10 @@ class ServerConfig
  	public:
 
  	 	// A UTILISER
+
+ 	 	//donne le path complet de la resssource, apres alias ou root
+		std::string	getFullPath(std::string uri, int location);
+
   
  	 	//Renvoie le premier argument de la Directive
  	 	//Exemple: "autoindex yes;" -> getDirectiveParameter([uri], "autoindex") == "yes"
