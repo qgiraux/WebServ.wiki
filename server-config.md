@@ -3,7 +3,7 @@
 Cette classe definit l'objet server-config contenant la configuration d'un bloc server.
 
 # ServerConfig (WIP)
-```
+``` c++
 
 //Classe de Configuration Server
 //Preciser request_uri pour obtenir la configuration appropriee pour l'uri
