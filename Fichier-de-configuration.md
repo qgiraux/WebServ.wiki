@@ -73,4 +73,5 @@ Deux niveaux de priorite : `server` et `location`.
 
 ### Alias
 [Doc nginx alias](https://nginx.org/en/docs/http/ngx_http_core_module.html#alias)
+
 [Doc nginx root](https://nginx.org/en/docs/http/ngx_http_core_module.html#root)
