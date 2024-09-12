@@ -17,18 +17,21 @@ class ServerConfig
  	 	//donne le path complet de la resssource, apres alias ou root
 		std::string	getFullPath(std::string uri, int location);
 
+        //donne l'identifiant de la location, qui est a fournir dans tous les autres appels
+        int getLocation(std::string uri);
+
   
  	 	//Renvoie le premier argument de la Directive
  	 	//Exemple: "autoindex yes;" -> getDirectiveParameter([uri], "autoindex") == "yes"
-		std::string	getDirectiveParameter(std::string request_uri, std::string directive_name);
+		std::string	getDirectiveParameter(int location, std::string directive_name);
 
  	 	//Renvoie les arguments de la Directive
 		//Exemple: "error_page 404 /youdieded.html;" -> getDirectiveParameters([uri], "error_page") == {"404", "/youdieded.html"}
- 	 	std::list<std::string>	getDirectiveParameters(std::string request_uri, std::string directive_name);
+ 	 	std::list<std::string>	getDirectiveParameters(int location, std::string directive_name);
 
  	 	//Verifie si l'agrument est present
  	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
-		bool		inDirectiveParameters(std::string request_uri, std::string directive_name, std::string parameter);
+		bool		inDirectiveParameters(int location, std::string directive_name, std::string parameter);
 
 		//Getter (address, port, server_name list)
 		const std::string		&getAddress(void) const;
@@ -37,7 +40,7 @@ class ServerConfig
 
 		// WIP
 		// Compare les infos requete avec le serveur
-		bool		serverCmp(std::string address; std::string port; std::string server_name);
+		bool		serverCmp(std::string address, std::string port, std::string server_name);
 
  	 	// EN VUE DE MODIFICATIONS DANS LE CODE
 
@@ -49,7 +52,9 @@ class ServerConfig
  	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
 	 	bool		inDirectives(std::string request_uri, std::string directive_name);
 
+
 };
+
 ```
 
 ### Directives
