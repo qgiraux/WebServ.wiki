@@ -13,7 +13,7 @@ class ServerConfig
  	public:
 
  	 	// A UTILISER
-
+  
  	 	//Renvoie le premier argument de la Directive
  	 	//Exemple: "autoindex yes;" -> getDirectiveParameter([uri], "autoindex") == "yes"
 		std::string	getDirectiveParameter(std::string request_uri, std::string directive_name);
@@ -53,7 +53,7 @@ class ServerConfig
 | ------------- | -------------                | -------------                                                          |  -------------  |
 |`server`       | /  [{}] | ServerConfig|  `main`|
 |`listen`| [ADDR:PORT] ou [PORT]| `getAddress()`; `getPort()` | `server`
-|`location`| [URI] [{}] | / | `server`
+|`location`| [URI] [{}] | int get_location(std::string uri); | `server`
 |`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| `getServerNames()` | `server`
 |`index`| [FILENAME,...] | `getDirectiveParameters(-, "index")` | `server` ou `location`
