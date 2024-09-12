@@ -54,7 +54,7 @@ Deux niveaux de priorite : `server` et `location`.
 | COMMANDES      |  ARGUMENTS                   | FONCTION                                                               |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
 |`server`       | aucun [{}]    | Ouvre un bloc server. Un bloc server doit contenir au moins un `listen`|  aucun (top level uniquement)|
-|`listen`| [ADDR:PORT] ou [PORT]| Configure le couple addresse:port sur lequel le serveur va ecouter. Il doit y avoir au moins un `listen` par bloc `server`. Si l'addresse n'est pas fournie, le serveur ecoute sur toutes les addresses disponibles (jerperez: non)| `server` uniquement
+|`listen`| `address[:port]`| Configure le couple addresse:port sur lequel le serveur va ecouter. Il doit y avoir 1 unique `listen` par bloc `server`. | `server` uniquement
 |`location`| [URI] [{}] | Definit un ensemble de regles valables pour une URI specifique. Toutes les instructions a l'interieur d'un bloc location surchargent les instructions precedentes dans le bloc server | `server` uniquement
 |`alias` | [PATH]| Pour la recherche de path, va remplacer URI de la requete par le chemin de l'alias | `server` ou `location`
 `server_name` | [DOMAIN,...]| Liste de noms de domaines (au moins un) servant a choisir entre plusieurs serveurs virtuels ecoutant sur une meme interface addresse:port | `server` uniquement
