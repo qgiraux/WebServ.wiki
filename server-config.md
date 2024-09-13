@@ -46,10 +46,6 @@ class ServerConfig
 
  	 	// EN VUE DE MODIFICATIONS DANS LE CODE
 
- 	 	//Complete les valeurs par defaut
- 	 	//Renvoie un code d'erreur en cas d'erreur
-		int		fillAll(void);
-
  	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
  	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
 	 	bool		inDirectives(std::string request_uri, std::string directive_name);
