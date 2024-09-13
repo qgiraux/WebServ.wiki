@@ -60,7 +60,7 @@ class ServerConfig
 | ------------- | -------------                | -------------                                                          |  -------------  |
 |`server`       | /  [{}] | ServerConfig|  `main`|
 |`listen`| [ADDR:PORT] ou [PORT]| `getAddress()`; `getPort()` | `server`
-|`location`| [URI] [{}] | int get_location(std::string uri); | `server`
+|`location`| [URI] [{}] | `get_location(std::string uri)' | `server`
 |`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| `getServerNames()` | `server`
 |`index`| [FILENAME,...] | `getDirectiveParameters(-, "index")` | `server` ou `location`
