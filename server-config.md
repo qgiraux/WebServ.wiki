@@ -48,7 +48,7 @@ class ServerConfig
 
  	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
  	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
-	 	bool		inDirectives(std::string request_uri, std::string directive_name);
+	 	bool		inDirectives(int location, std::string directive_name);
 
 
 };
@@ -64,12 +64,12 @@ class ServerConfig
 |`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| `getServerNames()` | `server`
 |`index`| [FILENAME,...] | `getDirectiveParameters(-, "index")` | `server` ou `location`
-|`error_page`| [ERROR_CODE,...] [PATH ABSOLU/custom_error.html] | `getDirectiveParameters(-, "error_page")` | `server` ou `location`
+|`error_page`| [ERROR_CODE,...] [PATH ABSOLU/custom_error.html] | `getCustomErrorPage(-, 404)` | `server` ou `location`
 |`client_max_body_size`|[BODY_SIZE]|`getDirectiveParameter(-, "client_max_body_size")`| `server` ou `location`
 |`autoindex` | ['on' / 'off'] | `getDirectiveParameter(-, "autoindex")` `inDirectiveParameters(-, "autoindex", 'off')`| `server` ou `location` |
 |`limit`| [GET POST DELETE] | `inDirectiveParameters(-, "limit", "GET");` | `server` ou `location` |
-|`cgi`| [LANGUAGE] ['yes' / 'no']  [INTERPRETER_PATH] ???| ??? | `server` ou `location` |
-|`return`| [30x] [URL COMPLETE / URI_ABSOLUE] ??? | ??? | `server` ou `location`
+|`cgi`| [LANGUAGE] [INTERPRETER_PATH] | WIP | `server` ou `location` |
+|`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | `inDirectives(-, "return")` | `server` ou `location`
 `client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
 
 
