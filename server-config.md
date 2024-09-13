@@ -40,11 +40,8 @@ class ServerConfig
 		const std::string		&getPort(void) const;
 		const std::list<std::string>	&getServerNames(void) const;
 
-		// WIP
 		// Compare les infos requete avec le serveur
 		bool		serverCmp(std::string address, std::string port, std::string server_name);
-
- 	 	// EN VUE DE MODIFICATIONS DANS LE CODE
 
  	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
  	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
