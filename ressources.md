@@ -17,9 +17,10 @@
 
 
 * [Understanding Nginx Server and Location Block Selection Algorithms](https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms)
-
+* [How the web works: HTTP and CGI explained](https://www.garshol.priv.no/download/text/http-tut.html)
 
 ### Outils
 * [ http request en bash pur](https://youtu.be/tSoFTD9Y8UU?si=oUisaADlMtYD8uWs)
 * [HTTP 1 Vs HTTP 2 Vs HTTP 3](https://www.youtube.com/watch?v=UMwQjFzTQXw)
 * [L'évolution du protocole HTTP](https://developer.mozilla.org/fr/docs/Web/HTTP/Basics_of_HTTP/Evolution_of_HTTP)
+
