@@ -23,5 +23,5 @@
 * [ http request en bash pur](https://youtu.be/tSoFTD9Y8UU?si=oUisaADlMtYD8uWs)
 * [HTTP 1 Vs HTTP 2 Vs HTTP 3](https://www.youtube.com/watch?v=UMwQjFzTQXw)
 * [L'évolution du protocole HTTP](https://developer.mozilla.org/fr/docs/Web/HTTP/Basics_of_HTTP/Evolution_of_HTTP)
-* [ Hurl : outil puissant pour ecrire des requetes perso] (https://hurl.dev/)
+* [ Hurl : outil puissant pour ecrire des requetes perso](https://hurl.dev/)
 
