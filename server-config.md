@@ -15,6 +15,7 @@ class ServerConfig
  	 	// A UTILISER
 
  	 	//donne le path complet de la resssource, apres alias ou root
+ 	 	//A VOIR: revoyer ou non une erreur si root depasse / fichier inexistant
 		std::string	getFullPath(std::string uri, int location);
 
                 //donne l'identifiant de la location, qui est a fournir dans tous les autres appels
