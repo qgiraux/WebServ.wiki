@@ -69,7 +69,8 @@ Deux niveaux de priorite : `server` et `location`.
 `client_body_path` | [PATH] | definit le PATH dans lequel le fichier sera uploade en cas de requete POST |  `server` ou `location` |
 
 
-
+###Location
+`The matching is performed against a normalized URI, after decoding the text encoded in the “%XX” form, resolving references to relative path components “.” and “..”, and possible [compression](https://nginx.org/en/docs/http/ngx_http_core_module.html#merge_slashes) of two or more adjacent slashes into a single slash.`
 
 ### Alias
 [Doc nginx alias](https://nginx.org/en/docs/http/ngx_http_core_module.html#alias)
