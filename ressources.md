@@ -2,7 +2,7 @@
 
 Requete http custom avec netcat :
 ```bash
-echo -e "GET /toto HTTP/2\nHost: jsonplaceholder.typicode.com\n\n" | nc localhost 80
+echo -e "GET /uri HTTP/1.1\nHost: server_name\n\n" | nc localhost 80
 ```
 
 
