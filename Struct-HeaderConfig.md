@@ -1,24 +1,29 @@
 ``` c++
+#define ERROR 1
+#define GET 2
+#define POST 3
+#define DELETE 4
+#define GET_CGI 5
+#define POST_CGI 6
 
-struct header_infos
+
+typedef struct s_header_infos
 {
-    int toDo;
-    int bodySize;
-    std::string ressourcePath; 
-    std::string interpreterPath; 
-    int returnCode;
-    bool keepAlive;
-    bool chunked;
-    std::string queryParams;
+	int toDo;
+	int returnCode;
+	bool chunked;
+	long bodySize;
+	int timestamp;
+	bool keepAlive;
+	std::string contentType;
+	int cgi_pid;
+	std::string ressourcePath;
+	std::string interpreterPath;
+	std::string queryParams;
+	int locationIndex;
+	int fd_ressource;
+	class ServerConfig *configServer;
 
-    #define ERROR 1
-    #define GET_CHUNK 2
-    #define GET_NOTCHUNK 3
-    #define POST_CHUNK 4
-    #define POST_NOTCHUNK 5
-    #define DELETE 6
-    #define GET_CGI 7
-    #define POST_CGI 8
+} header_infos;
 
-};
 ```
