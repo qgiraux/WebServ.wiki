@@ -1,5 +1,11 @@
 # Ressources
 
+Requete http custom avec netcat :
+```bash
+echo -e "GET /toto HTTP/2\nHost: jsonplaceholder.typicode.com\n\n" | nc localhost 80
+```
+
+
 ## Liens
 
 ### References
