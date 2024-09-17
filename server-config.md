@@ -53,7 +53,7 @@ class ServerConfig
 
  	 	//DEBUG: A editer dans ServerConfig.cpp directement, met a jour ServerConfig independement du parsing
  	 	//Utile pour faire des tests
- 	 	int	ServerConfig::_debugPlaceholder(int debug_input)
+ 	 	int	ServerConfig::_debugPlaceholder(int debug_input=0)
 };
 
 ```
