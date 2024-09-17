@@ -37,7 +37,7 @@ class ServerConfig
 		bool		inDirectiveParameters(int location, std::string directive_name, std::string parameter);
 
 		//Donne l'output pour les directives necessitant un input
-		std::string     getDirectiveOutput(std::string directive_name, std::string input);
+		std::string     getDirectiveOutput(int location, std::string directive_name, std::string input);
 
 		//Getter (address, port, server_name list)
 		const std::string		&getAddress(void) const;
