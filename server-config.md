@@ -51,7 +51,9 @@ class ServerConfig
  	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
 	 	//bool		inDirectives(int location, std::string directive_name);
 
-
+ 	 	//DEBUG: A editer dans ServerConfig.cpp directement, met a jour ServerConfig independement du parsing
+ 	 	//Utile pour faire des tests
+ 	 	int	ServerConfig::_debugPlaceholder(int debug_input)
 };
 
 ```
