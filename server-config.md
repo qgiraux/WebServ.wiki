@@ -47,9 +47,9 @@ class ServerConfig
 		// Compare les infos requete avec le serveur
 		bool		serverCmp(std::string address, std::string port, std::string server_name);
 
- 	 	//La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
+ 	 	//[DEPRECIATED]La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
  	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
-	 	bool		inDirectives(int location, std::string directive_name);
+	 	//bool		inDirectives(int location, std::string directive_name);
 
 
 };
