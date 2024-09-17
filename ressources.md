@@ -9,6 +9,7 @@ echo -e "GET /uri HTTP/1.1\nHost: server_name\n\n" | nc localhost 80
 ### Encoding URL
 Comment traduire les %XX dans les uri
 https://www.w3schools.com/tags/ref_urlenc%6Fde.ASP
+http://www.geekhideout.com/urlcode.shtml
 
 ### References
 
