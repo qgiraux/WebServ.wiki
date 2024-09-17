@@ -21,8 +21,9 @@ class ServerConfig
                 //donne l'identifiant de la location, qui est a fournir dans tous les autres appels
                 int getLocation(std::string uri);
 
-                //Si une error page custom est fournie, renvoie sont PATH, sinon renvoie une empty string
-                 std::string getCustomErrorPage(int loc, int errorCode);
+                //[DEPRECIATED]Si une error page custom est fournie, renvoie sont PATH, sinon renvoie une empty string
+                 //std::string getCustomErrorPage(int loc, int errorCode);
+
  	 	//Renvoie le premier argument de la Directive
  	 	//Exemple: "autoindex yes;" -> getDirectiveParameter([uri], "autoindex") == "yes"
 		std::string	getDirectiveParameter(int location, std::string directive_name);
