@@ -14,6 +14,8 @@ class ServerConfig
 
  	 	// A UTILISER
 
+ 	 	//Note: *les fonctions ont un comportement indetermine si directive_name est ""
+
  	 	//donne le path complet de la resssource, apres alias ou root
  	 	//A VOIR: revoyer ou non une erreur si root depasse / fichier inexistant
 		std::string	getFullPath(std::string uri, int location);
