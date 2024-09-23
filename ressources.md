@@ -24,6 +24,10 @@ http://www.geekhideout.com/urlcode.shtml
 	Spécifie HTTP/1.1 en détaillant la syntaxe des messages, le routage, et les aspects fondamentaux du protocole.
 	[Lien](https://www.rfc-editor.org/rfc/rfc9112)
 
+* Liste des differents Content-Encoding
+
+       [Lien](https://www.iana.org/assignments/http-parameters/http-parameters.xhtml#content-coding)
+
 
 * [Understanding Nginx Server and Location Block Selection Algorithms](https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms)
 * [How the web works: HTTP and CGI explained](https://www.garshol.priv.no/download/text/http-tut.html)
