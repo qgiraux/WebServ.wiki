@@ -25,7 +25,6 @@ http://www.geekhideout.com/urlcode.shtml
 	[Lien](https://www.rfc-editor.org/rfc/rfc9112)
 
 * Liste des differents Content-Encoding
-
        [Lien](https://www.iana.org/assignments/http-parameters/http-parameters.xhtml#content-coding)
 
 
