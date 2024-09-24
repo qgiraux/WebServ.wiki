@@ -33,6 +33,8 @@ http://www.geekhideout.com/urlcode.shtml
 
 * CGI explained(https://www.tutorialspoint.com/python/python_cgi_programming.htm)
 
+* Liste des variables CGI (https://fr.m.wikipedia.org/wiki/Variables_d%27environnement_CGI)
+
 ### Outils
 * [ http request en bash pur](https://youtu.be/tSoFTD9Y8UU?si=oUisaADlMtYD8uWs)
 * [HTTP 1 Vs HTTP 2 Vs HTTP 3](https://www.youtube.com/watch?v=UMwQjFzTQXw)
