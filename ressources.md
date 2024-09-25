@@ -36,9 +36,11 @@ http://www.geekhideout.com/urlcode.shtml
 * [Understanding Nginx Server and Location Block Selection Algorithms](https://www.digitalocean.com/community/tutorials/understanding-nginx-server-and-location-block-selection-algorithms)
 * [How the web works: HTTP and CGI explained](https://www.garshol.priv.no/download/text/http-tut.html)
 
-* CGI explained(https://www.tutorialspoint.com/python/python_cgi_programming.htm)
+* [CGI explained](https://www.tutorialspoint.com/python/python_cgi_programming.htm)
 
-* Liste des variables CGI (https://fr.m.wikipedia.org/wiki/Variables_d%27environnement_CGI)
+* [Liste des variables CGI](https://fr.m.wikipedia.org/wiki/Variables_d%27environnement_CGI)
+
+* [CGI in depths](https://www.sce.carleton.ca/courses/94580/CGI.html)
 
 ### Outils
 * [ http request en bash pur](https://youtu.be/tSoFTD9Y8UU?si=oUisaADlMtYD8uWs)
