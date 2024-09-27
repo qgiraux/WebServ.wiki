@@ -17,9 +17,11 @@ Le `quoting \` empeche l'interruption pour le charactere suivent.
 Les `espaces` sont ignores a l'exeption de `\n` qui termine les `commentaires`.
 Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `commentaire`.
 
-`server {
+```
+server {
   listen 127.0.0.1:80; #blabla
-}`
+}
+```
 
 # Class ServerConfig
 
