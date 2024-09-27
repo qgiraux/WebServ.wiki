@@ -24,6 +24,22 @@ Les `espaces` sont ignores a l'exeption de `\n` qui termine les `commentaires`.
 Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `commentaire`.
 
 
+### Directives
+| DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
+| ------------- | -------------                | -------------                                                          |  -------------  |
+|`server`       | /  [{}] | ServerConfig|  `main`|
+|`listen`| [ADDR:PORT] ou [PORT]| `getAddress()`; `getPort()` | `server`
+|`location`| [URI] [{}] | `get_location(std::string uri)` | `server`
+|`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
+`server_name` | [DOMAIN,...]| `getServerNames()` | `server`
+|`index`| [FILENAME,...] | `getDirectiveParameters(-, "index")` | `server` ou `location`
+|`error_page`| [ERROR_CODE,...] [PATH ABSOLU/custom_error.html] | `getDirectiveOutput(-, "error_page", "404")` | `server` ou `location`
+|`client_max_body_size`|[BODY_SIZE]|`getDirectiveParameter(-, "client_max_body_size")`| `server` ou `location`
+|`autoindex` | ['on' / 'off'] | `getDirectiveParameter(-, "autoindex")` `inDirectiveParameters(-, "autoindex", 'off')`| `server` ou `location` |
+|`limit`| [GET POST DELETE] | `inDirectiveParameters(-, "limit", "GET");` | `server` ou `location` |
+|`cgi`| [LANGUAGE] [INTERPRETER_PATH] | `getDirectiveOutput(-, "cgi", ".py");` | `server` ou `location` |
+|`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | `inDirectives(-, "return")` `getDirectiveParameters(-, "return").front()` `getDirectiveParameters(-, "return").back()` | `server` ou `location`
+`client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
 
 # Class ServerConfig
 
@@ -87,22 +103,6 @@ class ServerConfig
 
 ```
 
-### Directives
-| DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
-| ------------- | -------------                | -------------                                                          |  -------------  |
-|`server`       | /  [{}] | ServerConfig|  `main`|
-|`listen`| [ADDR:PORT] ou [PORT]| `getAddress()`; `getPort()` | `server`
-|`location`| [URI] [{}] | `get_location(std::string uri)` | `server`
-|`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
-`server_name` | [DOMAIN,...]| `getServerNames()` | `server`
-|`index`| [FILENAME,...] | `getDirectiveParameters(-, "index")` | `server` ou `location`
-|`error_page`| [ERROR_CODE,...] [PATH ABSOLU/custom_error.html] | `getDirectiveOutput(-, "error_page", "404")` | `server` ou `location`
-|`client_max_body_size`|[BODY_SIZE]|`getDirectiveParameter(-, "client_max_body_size")`| `server` ou `location`
-|`autoindex` | ['on' / 'off'] | `getDirectiveParameter(-, "autoindex")` `inDirectiveParameters(-, "autoindex", 'off')`| `server` ou `location` |
-|`limit`| [GET POST DELETE] | `inDirectiveParameters(-, "limit", "GET");` | `server` ou `location` |
-|`cgi`| [LANGUAGE] [INTERPRETER_PATH] | `getDirectiveOutput(-, "cgi", ".py");` | `server` ou `location` |
-|`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | `inDirectives(-, "return")` `getDirectiveParameters(-, "return").front()` `getDirectiveParameters(-, "return").back()` | `server` ou `location`
-`client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
 
 
 # ServerConfig [DEPRECIATED]
