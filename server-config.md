@@ -3,10 +3,18 @@
 Le fichier de configuration est compose de `directives` `server`.
 La syntax est largement copiee sur nginx.
 
-Une `directive` est soit `simple` ou `block`. Une `directive simple` est une suite de `mots` suivit du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mot suivents sont les `parametres`. Une `directive block` possede `nom` et `parametres` mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiees d'`instructions` et terminee du metacharacter `}`.
+Une `directive` est soit `simple` ou `block`.
+Une `directive simple` est une suite de `mots` suivit du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mot suivents sont les `parametres`. Une directive simple est toujours situee dans un block.
+L'ordre des directives importe. Si deux directive du meme nom se repete dans un block alors la derniere directive ecrase la precedente. A l'exception des directives `IO` pour lesquels ce comportement ne concerne les paires `Inputs/Output` qui viendrait a avoir deux `Output` differents de deux `Inputs` (deux directives) differentes.
 
-` \t\n`
-`{};`
+Une `directive block` possede `nom` et `parametres` mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiees d'`instructions` et terminee du metacharacter `}`. La block directive `server` doit a minima contenir une instruction `listen`.
+
+Un `mot` est une suite de characters. Ils sont entre eux par les `metacharacters` composes de `{};` et des espaces ` \t\n`.
+Afin d'inclure d'eventuels metacharacters dans les mots, il existe deux methodes de `quoting`.
+Le `quoting ""` empeche l'interruption par les metacharacters entre les deux `"`.
+Le `quoting \` empeche l'interruption pour le charactere suivent.
+
+Tout mot qui commence par `#` et qui n'est pas quoter est un debut de `commentaire`. Le commentaire s'interrompt a la fin de ligne `\n`.
 
 
 # Class ServerConfig
