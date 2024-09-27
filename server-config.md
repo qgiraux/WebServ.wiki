@@ -1,3 +1,11 @@
+# Fichier de configuration
+
+Le fichier de configurarion est compose de `directives` `server`.
+
+` \t\n`
+`{};`
+
+
 # Class ServerConfig
 
 Cette classe definit l'objet server-config contenant la configuration d'un bloc server.
