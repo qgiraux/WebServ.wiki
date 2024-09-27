@@ -2,6 +2,7 @@
 
 Le fichier de configurarion est compose de `directives` `server`.
 
+
 ` \t\n`
 `{};`
 
