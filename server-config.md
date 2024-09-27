@@ -1,7 +1,9 @@
 # Fichier de configuration
 
-Le fichier de configurarion est compose de `directives` `server`.
+Le fichier de configuration est compose de `directives` `server`.
+La syntax est largement copiee sur nginx.
 
+Une `directive` est soit `simple` ou `block`. Une `directive simple` est une suite de `mots` suivit du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mot suivents sont les `parametres`. Une `directive block` possede `nom` et `parametres` mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiees d'`instructions` et terminee du metacharacter `}`.
 
 ` \t\n`
 `{};`
