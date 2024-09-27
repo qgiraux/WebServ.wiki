@@ -14,7 +14,8 @@ Afin d'inclure d'eventuels metacharacters dans les mots, il existe deux methodes
 Le `quoting ""` empeche l'interruption par les metacharacters entre les deux `"`.
 Le `quoting \` empeche l'interruption pour le charactere suivent.
 
-Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `commentaire`. Le commentaire s'interrompt a la fin de ligne `\n`.
+Les `espaces` sont ignores a l'exeption de `\n` qui termine les `commentaires`.
+Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `commentaire`.
 
 
 # Class ServerConfig
