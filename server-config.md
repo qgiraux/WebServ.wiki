@@ -1,9 +1,14 @@
 # Fichier de configuration
 
-```
+``` conf
 server {
-  listen 127.0.0.1:80; #blabla
-}
+  listen 127.0.0.1:80; #a remplir obligatoirement
+  #valeurs par defaut
+  #autoindex off;
+  #root /;
+  #limit GET POST DELETE;
+  #client_body_path /var/www/default_upload_path;
+  #client_max_body_size 500000;
 ```
 
 Le fichier de configuration est compose de `directives` `server`.
