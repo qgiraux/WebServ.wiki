@@ -15,12 +15,12 @@ L'ordre des directives importe. Si deux directive du meme nom se repete dans un 
 
 Une `directive block` possede `nom` et `parametres` mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiees d'`instructions` et terminee du metacharacter `}`. La block directive `server` doit a minima contenir une instruction `listen`.
 
-Un `mot` est une suite de characters. Ils sont entre eux par les `metacharacters` composes de `{};` et des espaces ` \t\n`.
+Les characteres sont separes en `mots` par les `metacharacters` composes de `{};` et des espaces ` \t\n`.
 Afin d'inclure d'eventuels metacharacters dans les mots, il existe deux methodes de `quoting`.
-Le `quoting ""` empeche l'interruption par les metacharacters entre les deux `"`.
+Le `quoting ""` empeche l'interruption par les metacharacters entre les deux characteres `"`.
 Le `quoting \` empeche l'interruption pour le charactere suivent.
 
-Les `espaces` sont ignores a l'exeption de `\n` qui termine les `commentaires`.
+Les `espaces` sont ignores et a l'exeption de `\n` qui termine les `commentaires`.
 Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `commentaire`.
 
 
