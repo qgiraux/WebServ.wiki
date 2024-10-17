@@ -18,7 +18,7 @@ server {
 Le fichier de configuration est composé de `directives` `server`.
 La syntaxe est largement copiée sur Nginx.
 
-Une `directive` est soit `simple`, soit block`.
+Une `directive` est soit `simple`, soit `block`.
 Une `directive simple` est une suite de `mots` suivis du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mots suivants sont les `parametres`. Une directive simple est toujours située dans un block.
 L'ordre des directives importe. Si deux directives du même nom se répètent dans un block alors la dernière directive écrase la précédente. À l'exception des directives `IO` pour lesquelles ce comportement ne concerne pas les paires `Inputs/Output` qui viendraient à avoir deux `Output` différents de deux `Inputs` (deux directives) différentes.
 
