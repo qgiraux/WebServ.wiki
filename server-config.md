@@ -36,6 +36,7 @@ Le fichier de configuration est invalide si un des points suivants est vrai :
 Il ne permet pas de lancer au moins un serveur;
 Au moins une `directive block` est mal nestee;
 Au moins une `directive simple` est inconnue.
+Tout autre cas est indéfini et est susceptible d’être changé.
 
 ### Directives
 | DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
