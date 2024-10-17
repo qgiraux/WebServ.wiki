@@ -50,7 +50,7 @@ Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `comme
 |`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | `inDirectives(-, "return")` `getDirectiveParameters(-, "return").front()` `getDirectiveParameters(-, "return").back()` | `server` ou `location`
 `client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
 
-Note: Le parser affiche une erreur uniquement si la fichier de configuration ne permet pas de lancer de serveur(s). Il ne produit pas d'erreur si les directives sont ambigues. Selon cette logique les nouvelles directives ecrasent les precedante. A l'exception de `cgi` et `error_page` ou seule les paires peuvent etre changees.
+Note: Le parser affiche une erreur uniquement si la fichier de configuration ne permet pas de lancer de serveur(s). Il ne produit pas d'erreur si les directives sont ambigues. Selon cette logique les nouvelles directives ecrasent les precedantes. A l'exception de `cgi` et `error_page` ou seule les paires peuvent etre changees.
 
 Ex: `listen 127.0.0.1:80; listen 127.0.0.1:8080;` -> `listen 127.0.0.1:8080;`
 
