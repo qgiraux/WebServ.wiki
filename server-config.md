@@ -50,6 +50,10 @@ Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `comme
 |`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | `inDirectives(-, "return")` `getDirectiveParameters(-, "return").front()` `getDirectiveParameters(-, "return").back()` | `server` ou `location`
 `client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
 
+Note: Les nouvelles directives ecrasent les precedante. A l'exception de `cgi` et `error_page` ou seule les paires peuvent etre changees.
+Ex: `listen 127.0.0.1:80; listen 127.0.0.1:8080;` -> `listen 127.0.0.1:8080`
+Ex: `error_page 404 402 error.html; error_page 404 error404.html` ; -> `error_page 402 error.html; error_page 404 error404.html`
+
 # Class ServerConfig
 
 Cette classe definit l'objet server-config contenant la configuration d'un bloc server.
@@ -110,70 +114,6 @@ class ServerConfig
  	 	int	ServerConfig::_debugPlaceholder(int debug_input=0)
 };
 
-```
 
-
-
-# ServerConfig [DEPRECIATED]
-```
-class ServerConfig
-{
-	private:
-		std::string	address;
-		std::string	port;
-		std::list<std::string> server_names;
-		std::map<std::string setting_name, std::string setting_value> top_settings;
-		std::map<std::string request_uri, std::map settings> locations;
-	public:
-		std::string get_error_page(std::string request_uri, int error_code);
-		bool get_autoindex_status(std::string request_uri);
-		bool get_method_status(std::string request_uri, std::string method); // est-ce-que la methode est autorisee?
-		bool get_cgi_path(std::string request_uri, std::string cgi);
-
-		int get_return(std::string request_uri, std::string &new_host); // renvoie -1 pas de redirection | redirection : 301 ou 302
-																	  // et set la reference new_host
-		std::string get_directive( std::string request_uri, std::string directive);
-			// std::string get_full_ressource_path(std::string uri);
-			// std::string get_client_max_body_size(std::string uri);
-
-
-}
-
-```
-## Methodes
-
-| **Prototype**    |      **Usage**  |
-| --------- | -----          |
-|`std::string  get_directive( std::string request_uri, std::string directive)`| Retourne la directive demandee : full_ressource (completee avec l'alias) / max_body_size
-|	`bool get_method_status(std::string request_uri, std::string method); `| est-ce-que la methode est autorisee?|
-|`bool get_autoindex_status(std::string request_uri);`| retourne si l'autoindex est autorise pour cette uri/repertoire|
-|`bool get_cgi_path(std::string request_uri, std::string cgi); `|retourne le path complet vers l'interpreteur CGI. Retourne une chaine vide si le cgi n'est pas autorise ou n'existe pas|
-|`int get_return(std::string request_uri, std::string &new_host);`| renvoie -1 pas de redirection  redirection : 301 ou 302  et set la reference new_host|
-|`std::string get_error_page(std::string request_uri, int error_code);`| retourne le path vers la page d'erreur|
-
-## Ordre de priorite
-
-### Recherche des location
-A partir de l'URI on commence par chercher la location exact en reduisant le path recursivement ( /path/to/uri --> /path/to --> /path --> /).
-La location / est une location fallback qui est presente par defaut dans tous les
-blocs server.
-(jerperez: il faut cpmpleter pour la directive alias)
-
-### Recherche de directive
-Quand une methode publique depend d'une directive elle va d'abord chercher si une location matche, si aucune location ne matche
-
-## Valeur par defaut
-Ces valeurs dont determinee par defaut dans la map top settings lors de la construction de l'objet. Elles peuvent etre overridees lors du parsing des directives top level du server.
-
-* `autoindex off`
-* `alias /var/www/html/`
-* `index index.html`
-* `limit GET POST DELETE`
-* `client_body_path /var/www/default_upload_path`
-* `client_max_body_size 500000`
-* `location / {}` ==> Est ajoutee comme location par defaut dans la map locations (jerperez: non, pas besoin j'utilise les valeurs par defaut)
-
-
-## Ressource
 
 
