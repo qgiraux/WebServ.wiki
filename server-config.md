@@ -43,7 +43,7 @@ Tout autre cas est indéfini et est susceptible d’être changé.
 | DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
 | ------------- | -------------                | -------------                                                          |  -------------  |
 |`server`       | /  [{}] | ServerConfig|  `main`|
-|`listen`| [ADDR:PORT] ou [PORT]| `getAddress()`; `getPort()` | `server`
+|`listen`| [ADDR:PORT] | `getAddress()`; `getPort()` | `server`
 |`location`| [URI] [{}] | `get_location(std::string uri)` | `server`
 |`alias` | [PATH]| `getDirectiveParameter(-, "alias")` | `server` ou `location`
 `server_name` | [DOMAIN,...]| `getServerNames()` | `server`
