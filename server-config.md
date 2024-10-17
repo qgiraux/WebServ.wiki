@@ -72,21 +72,15 @@ class ServerConfig
 
  	 	// A UTILISER
 
- 	 	//Note: *les fonctions ont un comportement indetermine si directive_name est ""
-
  	 	//donne le path complet de la resssource, apres alias ou root
- 	 	//A VOIR: revoyer ou non une erreur si root depasse / fichier inexistant
-		std::string	getFullPath(std::string uri, int location);
+		std::string	getFullPath(const std::string &decoded_uri, int location) const;
 
                 //donne l'identifiant de la location, qui est a fournir dans tous les autres appels
-                int getLocation(std::string uri);
-
-                //[DEPRECIATED]Si une error page custom est fournie, renvoie sont PATH, sinon renvoie une empty string
-                 //std::string getCustomErrorPage(int loc, int errorCode);
+                int		getLocation(const std::string &decoded_uri) const;
 
  	 	//Renvoie le premier argument de la Directive
  	 	//Exemple: "autoindex yes;" -> getDirectiveParameter([uri], "autoindex") == "yes"
-		std::string	getDirectiveParameter(int location, std::string directive_name);
+		const std::string 	&getDirectiveParameter(int location, std::string directive_name) const;
 
  	 	//Renvoie les arguments de la Directive
 		//Exemple: "error_page 404 /youdieded.html;" -> getDirectiveParameters([uri], "error_page") == {"404", "/youdieded.html"}
