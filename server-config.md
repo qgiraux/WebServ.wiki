@@ -22,11 +22,11 @@ Une `directive` est soit `simple`, soit `block`.
 Une `directive simple` est une suite de `mots` suivis du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mots suivants sont les `parametres`. Une directive simple est toujours située dans un block.
 L'ordre des directives importe. Si deux directives du même nom se répètent dans un block alors la dernière directive écrase la précédente. À l'exception des directives `IO` pour lesquelles ce comportement ne concerne pas les paires `Inputs/Output` qui viendraient à avoir deux `Output` différents de deux `Inputs` (deux directives) différentes.
 
-Une `directive block` possède `nom` et `paramètres`, mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiées d'`instructions` et terminée du metacharacter `}`. La block directive `server` doit a minima contenir une instruction `listen`.
+Une `directive block` possède `nom` et `paramètres`, mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiées d'`instructions` et terminée du metacharacter `}`. La block directive `server` doit a minima contenir une instruction `listen` correctement formatée.
 
-Les characteres sont separes en `mots` par les `metacharacters` composes de `{};` et des espaces ` \t\n`.
+Les caractères sont séparés en `mots` par les `metacharacters` composes de `{};` et des espaces ` \t\n`.
 Afin d'inclure d'éventuels métacharacters dans les mots, il existe deux méthodes de `quoting`.
-Le `quoting ""` empêche l'interruption par les metacharacters entre les deux characteres `"`.
+Le `quoting ""` empêche l'interruption par les metacharacters entre les deux caractères `"`.
 Le `quoting \` empêche l'interruption pour le caractère suivant.
 
 Les `espaces` sont ignorés, à l'exception de `\n` qui termine les `commentaires`.
