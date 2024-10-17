@@ -88,7 +88,7 @@ class ServerConfig
 
  	 	//Verifie si l'agrument est present
  	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
-		bool				inDirectiveParameters(\
+		bool	inDirectiveParameters(\
 			int location, \
 			std::string directive_name, \
 			std::string parameter) const;
@@ -102,14 +102,14 @@ class ServerConfig
 		const std::list<std::string>	&getServerNames(void) const;
 
 		// Compare les infos requete avec le serveur
-		bool				serverCmp(const std::string &address, const std::string &port) const;
-		bool				serverCmp(const std::string &address, const std::string &port, const std::string &server_name) const;
+		bool	serverCmp(const std::string &address, const std::string &port) const;
+		bool	serverCmp(const std::string &address, const std::string &port, const std::string &server_name) const;
 
  	 	//DEBUG: A editer dans ServerConfig.cpp directement, met a jour ServerConfig independement du parsing
  	 	//Utile pour faire des tests
- 	 	int	ServerConfig::_debugPlaceholder(int debug_input=0)
+ 	 	int	_debugPlaceholder(int debug_input=0);
+ 	 	void	_debug_print(void); //
 };
- 	 	void				_debug_print(void); //
 
 
 
