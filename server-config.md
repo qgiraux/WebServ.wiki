@@ -15,22 +15,22 @@ server {
 }
 ```
 
-Le fichier de configuration est compose de `directives` `server`.
-La syntax est largement copiee sur nginx.
+Le fichier de configuration est composé de `directives` `server`.
+La syntaxe est largement copiée sur Nginx.
 
-Une `directive` est soit `simple` ou `block`.
-Une `directive simple` est une suite de `mots` suivit du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mot suivents sont les `parametres`. Une directive simple est toujours situee dans un block.
-L'ordre des directives importe. Si deux directive du meme nom se repete dans un block alors la derniere directive ecrase la precedente. A l'exception des directives `IO` pour lesquels ce comportement ne concerne les paires `Inputs/Output` qui viendrait a avoir deux `Output` differents de deux `Inputs` (deux directives) differentes.
+Une `directive` est soit `simple`, soit block`.
+Une `directive simple` est une suite de `mots` suivis du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mots suivants sont les `parametres`. Une directive simple est toujours située dans un block.
+L'ordre des directives importe. Si deux directives du même nom se répètent dans un block alors la dernière directive écrase la précédente. À l'exception des directives `IO` pour lesquelles ce comportement ne concerne pas les paires `Inputs/Output` qui viendraient à avoir deux `Output` différents de deux `Inputs` (deux directives) différentes.
 
-Une `directive block` possede `nom` et `parametres` mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiees d'`instructions` et terminee du metacharacter `}`. La block directive `server` doit a minima contenir une instruction `listen`.
+Une `directive block` possède `nom` et `paramètres`, mais est suivi du `metacharacter` `{` puis d'une suite de `directives` qualifiées d'`instructions` et terminée du metacharacter `}`. La block directive `server` doit a minima contenir une instruction `listen`.
 
 Les characteres sont separes en `mots` par les `metacharacters` composes de `{};` et des espaces ` \t\n`.
-Afin d'inclure d'eventuels metacharacters dans les mots, il existe deux methodes de `quoting`.
-Le `quoting ""` empeche l'interruption par les metacharacters entre les deux characteres `"`.
-Le `quoting \` empeche l'interruption pour le charactere suivent.
+Afin d'inclure d'éventuels métacharacters dans les mots, il existe deux méthodes de `quoting`.
+Le `quoting ""` empêche l'interruption par les metacharacters entre les deux characteres `"`.
+Le `quoting \` empêche l'interruption pour le caractère suivant.
 
-Les `espaces` sont ignores et a l'exeption de `\n` qui termine les `commentaires`.
-Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `commentaire`.
+Les `espaces` sont ignorés, à l'exception de `\n` qui termine les `commentaires`.
+Tout mot qui commence par `#` et qui n'est pas en `quote` est un début de `commentaire`.
 
 
 ### Directives
@@ -49,12 +49,6 @@ Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `comme
 |`cgi`| [LANGUAGE] [INTERPRETER_PATH] | `getDirectiveOutput(-, "cgi", ".py");` | `server` ou `location` |
 |`return`| [30x] [URL COMPLETE / URI_ABSOLUE] | `inDirectives(-, "return")` `getDirectiveParameters(-, "return").front()` `getDirectiveParameters(-, "return").back()` | `server` ou `location`
 `client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
-
-Note: Le parser affiche une erreur uniquement si la fichier de configuration ne permet pas de lancer de serveur(s). Il ne produit pas d'erreur si les directives sont ambigues. Selon cette logique les nouvelles directives ecrasent les precedantes. A l'exception de `cgi` et `error_page` ou seule les paires peuvent etre changees.
-
-Ex: `listen 127.0.0.1:80; listen 127.0.0.1:8080;` -> `listen 127.0.0.1:8080;`
-
-Ex: `error_page 404 402 error.html; error_page 404 error404.html;` -> `error_page 402 error.html; error_page 404 error404.html;`
 
 # Class ServerConfig
 
