@@ -51,7 +51,9 @@ Tout mot qui commence par `#` et qui n'est pas en `quote` est un debut de `comme
 `client_body_path` | [PATH] | `getDirectiveParameter(-, "client_body_path")` |  `server` ou `location` |
 
 Note: Les nouvelles directives ecrasent les precedante. A l'exception de `cgi` et `error_page` ou seule les paires peuvent etre changees.
+
 Ex: `listen 127.0.0.1:80; listen 127.0.0.1:8080;` -> `listen 127.0.0.1:8080`
+
 Ex: `error_page 404 402 error.html; error_page 404 error404.html` ; -> `error_page 402 error.html; error_page 404 error404.html`
 
 # Class ServerConfig
