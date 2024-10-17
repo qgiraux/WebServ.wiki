@@ -60,7 +60,7 @@ Tout autre cas est indéfini et est susceptible d’être changé.
 
 Cette classe definit l'objet server-config contenant la configuration d'un bloc server.
 
-# ServerConfig (WIP)
+# ServerConfig
 ``` c++
 
 //Classe de Configuration Server
