@@ -33,9 +33,9 @@ Les `espaces` sont ignorés, à l'exception de `\n` qui termine les `commentaire
 Tout mot qui commence par `#` et qui n'est pas en `quote` est un début de `commentaire`.
 
 Le fichier de configuration est invalide si un des points suivants est vrai :
--Il ne permet pas de lancer au moins un serveur.
--Au moins une `directive block` est mal nestee.
--Au moins une `directive simple` est inconnue.
+Il ne permet pas de lancer au moins un serveur;
+Au moins une `directive block` est mal nestee;
+Au moins une `directive simple` est inconnue.
 
 ### Directives
 | DIRECTIVE      |  SYNTAX .conf                  | Y ACCEDER DANS  SERVERCONFIG                                                              |  BLOC  |
