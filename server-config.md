@@ -16,7 +16,7 @@ server {
 ```
 
 Le fichier de configuration est composé de `directives` `server`.
-La syntaxe est largement copiée sur Nginx.
+La syntaxe est largement copiée sur [Nginx](http://nginx.org/en/docs/beginners_guide.html#conf_structure).
 
 Une `directive` est soit `simple`, soit `block`.
 Une `directive simple` est une suite de `mots` suivis du `metacharacter` `;`. Le premier mot est le `nom` de la directive. Les mots suivants sont les `parametres`. Une directive simple est toujours située dans un block.
