@@ -84,14 +84,17 @@ class ServerConfig
 
  	 	//Renvoie les arguments de la Directive
 		//Exemple: "error_page 404 /youdieded.html;" -> getDirectiveParameters([uri], "error_page") == {"404", "/youdieded.html"}
- 	 	std::list<std::string>	getDirectiveParameters(int location, std::string directive_name);
+ 	 	const parameters_t	&getDirectiveParameters(int location, std::string directive_name) const;
 
  	 	//Verifie si l'agrument est present
  	 	//Exemple: "index GET POST DELETE;" -> inDirectiveParameters([uri], "index", "GET") == true
-		bool		inDirectiveParameters(int location, std::string directive_name, std::string parameter);
+		bool				inDirectiveParameters(\
+			int location, \
+			std::string directive_name, \
+			std::string parameter) const;
 
 		//Donne l'output pour les directives necessitant un input
-		std::string     getDirectiveOutput(int location, std::string directive_name, std::string input);
+		const std::string	&getDirectiveOutput(int location, std::string directive_name, std::string input) const;
 
 		//Getter (address, port, server_name list)
 		const std::string		&getAddress(void) const;
@@ -99,16 +102,14 @@ class ServerConfig
 		const std::list<std::string>	&getServerNames(void) const;
 
 		// Compare les infos requete avec le serveur
-		bool		serverCmp(std::string address, std::string port, std::string server_name);
-
- 	 	//[DEPRECIATED]La directive existe-elle dans le block ? A utiliser pour eviter les erreurs.
- 	 	//Exemple: "patate 12 13;" -> inDirectives([uri], "patate") == true
-	 	//bool		inDirectives(int location, std::string directive_name);
+		bool				serverCmp(const std::string &address, const std::string &port) const;
+		bool				serverCmp(const std::string &address, const std::string &port, const std::string &server_name) const;
 
  	 	//DEBUG: A editer dans ServerConfig.cpp directement, met a jour ServerConfig independement du parsing
  	 	//Utile pour faire des tests
  	 	int	ServerConfig::_debugPlaceholder(int debug_input=0)
 };
+ 	 	void				_debug_print(void); //
 
 
 
