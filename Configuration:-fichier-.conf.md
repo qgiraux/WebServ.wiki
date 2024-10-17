@@ -40,10 +40,10 @@ Au moins une `directive simple` est inconnue.
 
 Tout autre cas est indéfini et est susceptible d’être changé.
 
-### Priorite
-Deux niveaux de priorite : `server` et `location`.
-`server` : le setting va s'appliquer a toutes les location du server.
-`location` : le setting ne va s'appliquer que si la location 'matche' et va **surcharger** le setting server preexistant.
+### Location
+Les `directives simples` s'appliquent selon `server` `location`.
+`server` : la directive va s'appliquer a toutes les locations du server.
+`location` : la directive va s'appliquer en priorite si la location correspond a l'`uri`.
 
 
 ### Mots-cles
